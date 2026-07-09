@@ -4,7 +4,7 @@ Generate secure random passwords using HTML, CSS, and JavaScript.
 
 ## 📸 Screenshot
 
-![Random Password Generator](screenshot.png)
+![Random Password Generator](Screenshot (200).png)
 
 ## 🚀 Live Demo
 
