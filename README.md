@@ -8,7 +8,7 @@ Generate secure random passwords using HTML, CSS, and JavaScript.
 
 ## 🚀 Live Demo
 
-https://sparkling-concha-8c6877.netlify.app/
+[https://sparkling-concha-8c6877.netlify.app/](https://random-passwird-generator.netlify.app/)
 
 ## 📂 GitHub Repository
 
